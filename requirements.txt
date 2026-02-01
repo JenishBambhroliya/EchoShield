@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchaudio
+numpy
+scipy
+librosa
+pydub
+python-dotenv
+transformers
+pydantic
+pydantic-settings
+soundfile
+requests
+torchcodec
